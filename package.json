@@ -216,7 +216,7 @@
     "i18next": "^22.4.13",
     "iconv-lite": "^0.6.3",
     "immer": "^10.1.1",
-    "jotai": "^2.1.0",
+    "jotai": "^2.12.5",
     "jotai-immer": "^0.4.1",
     "jotai-optics": "^0.3.0",
     "js-tiktoken": "^1.0.7",
